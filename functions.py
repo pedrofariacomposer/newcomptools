@@ -247,3 +247,5 @@ def vert(series, chord_size = 4, intervals=[3,4]):
             chord.append(new_el)
         result.append(chord)
     return result
+
+
